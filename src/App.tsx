@@ -25,8 +25,11 @@
 //    - Pedir a clientes que dejen reseñas en Google
 //    - Es GRATIS y es lo que más ayuda a aparecer en "pintor jaca"
 //
-// 5. FUNCIONALIDAD (pendiente de corregir)
-//    - Revisar y pulir detalles de la web con el cliente
+// 5. CONTENIDO LEGAL (ya implementado - revisar datos si cambian)
+//    - Aviso Legal, Política de Privacidad y Política de Cookies: OK
+//    - Banner de cookies: OK
+//    - robots.txt: OK
+//    - Favicon: OK
 //
 // =============================================================================
 
@@ -38,6 +41,8 @@ import Services from './components/Services';
 import QuoteSection from './components/QuoteSection';
 import AIAdvisor from './components/AIAdvisor';
 import Footer from './components/Footer';
+import LegalPage from './components/LegalPage';
+import CookieBanner from './components/CookieBanner';
 import { SectionId } from './types';
 import { useNavigation } from './hooks/useNavigation';
 
@@ -78,6 +83,15 @@ const App: React.FC = () => {
             <Footer onNavigate={navigateTo} />
           </div>
         );
+      case 'aviso-legal':
+      case 'privacidad':
+      case 'cookies':
+        return (
+          <>
+            <LegalPage page={currentView} onNavigate={navigateTo} />
+            <Footer onNavigate={navigateTo} />
+          </>
+        );
       default:
         return null;
     }
@@ -94,6 +108,8 @@ const App: React.FC = () => {
       <main className="pt-20">
         {renderContent()}
       </main>
+
+      <CookieBanner onNavigate={navigateTo} />
 
       {/* WhatsApp Floating Button - Updated with the new phone number */}
       <a

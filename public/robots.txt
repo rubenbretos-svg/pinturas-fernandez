@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinturas-juan-fernandez.vercel.app/sitemap.xml

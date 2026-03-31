@@ -24,4 +24,4 @@ export enum SectionId {
   Contact = 'contact'
 }
 
-export type AppView = 'landing' | 'quote' | 'ai-advisor';
+export type AppView = 'landing' | 'quote' | 'ai-advisor' | 'aviso-legal' | 'privacidad' | 'cookies';

@@ -56,7 +56,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <p className="text-[9px] uppercase tracking-[0.3em] text-white/20">
               © 2026 Juan Fernández • Pinturas y decoración
             </p>
-            <div className="flex items-center">
+            <div className="flex items-center gap-6">
               <a
                 href="https://www.instagram.com/pinturasfernandez_/"
                 target="_blank"
@@ -66,6 +66,28 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 Instagram
               </a>
             </div>
+          </div>
+
+          {/* Legal links */}
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <button
+              onClick={() => onNavigate?.('aviso-legal')}
+              className="text-[9px] uppercase tracking-widest text-white/20 hover:text-white/50 transition-colors"
+            >
+              Aviso Legal
+            </button>
+            <button
+              onClick={() => onNavigate?.('privacidad')}
+              className="text-[9px] uppercase tracking-widest text-white/20 hover:text-white/50 transition-colors"
+            >
+              Política de Privacidad
+            </button>
+            <button
+              onClick={() => onNavigate?.('cookies')}
+              className="text-[9px] uppercase tracking-widest text-white/20 hover:text-white/50 transition-colors"
+            >
+              Política de Cookies
+            </button>
           </div>
         </div>
       </div>
