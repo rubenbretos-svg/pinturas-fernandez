@@ -63,7 +63,7 @@ const App: React.FC = () => {
         return (
           <>
             <div id={SectionId.Home}>
-              <Hero onQuoteClick={() => navigateTo('quote')} />
+              <Hero onQuoteClick={() => navigateTo('quote')} onEstimatorClick={() => navigateTo('ai-advisor')} />
             </div>
 
             <Features />

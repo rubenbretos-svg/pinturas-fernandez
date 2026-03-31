@@ -3,9 +3,10 @@ import React from 'react';
 
 interface HeroProps {
   onQuoteClick: () => void;
+  onEstimatorClick: () => void;
 }
 
-const Hero: React.FC<HeroProps> = ({ onQuoteClick }) => {
+const Hero: React.FC<HeroProps> = ({ onQuoteClick, onEstimatorClick }) => {
   return (
     <section className="relative h-[90vh] flex items-center overflow-hidden">
       <div className="absolute inset-0">
@@ -21,7 +22,7 @@ const Hero: React.FC<HeroProps> = ({ onQuoteClick }) => {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
         <div className="inline-block px-4 py-1.5 mb-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-full">
           <span className="text-white text-[10px] font-bold tracking-[0.3em] uppercase">
-            Especialistas en Pintura y Decoración
+            Pintores profesionales en Jaca y comarca
           </span>
         </div>
 
@@ -30,7 +31,7 @@ const Hero: React.FC<HeroProps> = ({ onQuoteClick }) => {
         </h1>
 
         <p className="max-w-2xl mx-auto text-lg md:text-xl text-white/90 font-light mb-12 leading-relaxed">
-          Acabados impecables con materiales de primera calidad. Transformamos sus espacios con profesionalidad.
+          Presupuesto gratuito y respuesta en 24h. Trabajamos en Jaca, Sabiñánigo y todo el Pirineo Aragonés.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
@@ -38,7 +39,7 @@ const Hero: React.FC<HeroProps> = ({ onQuoteClick }) => {
             onClick={onQuoteClick}
             className="w-full sm:w-auto px-12 py-5 bg-white text-premium-dark text-sm font-bold tracking-[0.2em] uppercase hover:bg-gray-100 transition-all shadow-2xl hover:scale-105"
           >
-            Pedir Presupuesto Gratis
+            Presupuesto gratis · Respuesta en 24h
           </button>
           <a
             href="https://www.instagram.com/pinturasfernandez_/"
@@ -48,6 +49,16 @@ const Hero: React.FC<HeroProps> = ({ onQuoteClick }) => {
           >
             Ver Nuestros Trabajos
           </a>
+        </div>
+
+        {/* Estimador como gancho secundario */}
+        <div className="mt-8">
+          <button
+            onClick={onEstimatorClick}
+            className="text-white/60 hover:text-white text-sm transition-colors underline underline-offset-4 decoration-white/30 hover:decoration-white"
+          >
+            ¿Quieres saber el precio antes? Estímalo en 30 segundos →
+          </button>
         </div>
       </div>
 

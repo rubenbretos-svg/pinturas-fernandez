@@ -36,7 +36,7 @@ export const SERVICES_DATA: Service[] = [
 export const VALUES = [
   {
     title: 'Garantía de Calidad',
-    description: 'Materiales de gran calidad y acabados duraderos en cada proyecto.',
+    description: 'Pinturas y materiales de primera calidad. Acabados duraderos que se notan desde el primer día.',
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4" />
@@ -46,7 +46,7 @@ export const VALUES = [
   },
   {
     title: 'Puntualidad',
-    description: 'Respetamos los plazos acordados para minimizar molestias.',
+    description: 'Terminamos en el plazo acordado. Sin retrasos ni sorpresas de última hora.',
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -55,7 +55,7 @@ export const VALUES = [
   },
   {
     title: 'Limpieza Total',
-    description: 'Protegemos su mobiliario y dejamos todo impecable.',
+    description: 'Cubrimos muebles y suelos antes de empezar. Al terminar, recogemos todo y no queda rastro.',
     icon: (
       <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
