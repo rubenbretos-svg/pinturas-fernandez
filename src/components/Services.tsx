@@ -35,6 +35,7 @@ const Services: React.FC<ServicesProps> = ({ onNavigate }) => {
                 <img
                   src={service.image}
                   alt={service.title}
+                  loading="lazy"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none'; // Hide if local image fails

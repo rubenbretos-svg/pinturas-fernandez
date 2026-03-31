@@ -13,19 +13,27 @@
 //    - Verificar dominio en Resend para enviar desde contacto@pinturasfernandez.es
 //    - Actualizar "from" en api/quote.ts con el nuevo email
 //
-// 3. CONTENIDO (cuando Juan lo confirme)
+// 3. GOOGLE SEARCH CONSOLE (hacer DESPUÉS de tener dominio propio)
+//    - Ir a search.google.com/search-console
+//    - Añadir propiedad con el dominio definitivo
+//    - Verificar propiedad subiendo el archivo HTML que te dan a public/
+//    - Enviar sitemap: sitemap.xml
+//    - Actualizar la URL en public/sitemap.xml y en index.html (canonical) con el dominio nuevo
+//    - Sin esto Google no indexa la web ("pintor jaca" no aparecerá)
+//
+// 4. CONTENIDO (cuando Juan lo confirme)
 //    - Actualizar precios en src/utils/constants.tsx (BASE_PRICES en AIAdvisor.tsx)
 //    - Revisar textos y descripciones de servicios en src/utils/constants.tsx
 //    - Sustituir fotos si hay mejores (carpeta public/)
 //
-// 4. GOOGLE MY BUSINESS (imprescindible para SEO local)
+// 5. GOOGLE MY BUSINESS (imprescindible para SEO local)
 //    - Crear ficha en business.google.com
 //    - Rellenar: nombre, dirección Jaca, teléfono 699 974 173, categoría "Pintor"
 //    - Subir fotos de trabajos realizados
 //    - Pedir a clientes que dejen reseñas en Google
 //    - Es GRATIS y es lo que más ayuda a aparecer en "pintor jaca"
 //
-// 5. CONTENIDO LEGAL (ya implementado - revisar datos si cambian)
+// 6. CONTENIDO LEGAL (ya implementado - revisar datos si cambian)
 //    - Aviso Legal, Política de Privacidad y Política de Cookies: OK
 //    - Banner de cookies: OK
 //    - robots.txt: OK

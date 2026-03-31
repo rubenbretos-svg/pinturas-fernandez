@@ -11,7 +11,8 @@ const QuoteSection: React.FC<QuoteSectionProps> = ({ onBack }) => {
     email: '',
     phone: '',
     interests: [] as string[],
-    details: ''
+    details: '',
+    _trap: '' // honeypot: los bots lo rellenan, los humanos no lo ven
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
@@ -27,6 +28,11 @@ const QuoteSection: React.FC<QuoteSectionProps> = ({ onBack }) => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    // Si el campo honeypot tiene contenido, es un bot — simular éxito sin enviar
+    if (formData._trap) {
+      setStatus('success');
+      return;
+    }
     setIsSubmitting(true);
     try {
       const response = await fetch('/api/quote', {
@@ -36,7 +42,7 @@ const QuoteSection: React.FC<QuoteSectionProps> = ({ onBack }) => {
       });
       if (!response.ok) throw new Error('Error en el servidor');
       setStatus('success');
-      setFormData({ name: '', email: '', phone: '', interests: [], details: '' });
+      setFormData({ name: '', email: '', phone: '', interests: [], details: '', _trap: '' });
     } catch {
       setStatus('error');
     } finally {
@@ -103,6 +109,17 @@ const QuoteSection: React.FC<QuoteSectionProps> = ({ onBack }) => {
               </div>
             )}
             <form onSubmit={handleSubmit} className="space-y-12">
+              {/* Honeypot: oculto para humanos, los bots lo rellenan */}
+              <div style={{ display: 'none' }} aria-hidden="true">
+                <input
+                  type="text"
+                  name="_trap"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  value={formData._trap}
+                  onChange={e => setFormData({ ...formData, _trap: e.target.value })}
+                />
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <div className="space-y-2">
                   <label className="text-[10px] font-bold uppercase tracking-widest text-gray-400">Nombre Completo</label>
