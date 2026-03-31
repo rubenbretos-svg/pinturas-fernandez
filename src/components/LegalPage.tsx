@@ -7,41 +7,37 @@ interface LegalPageProps {
   onNavigate: (view: AppView) => void;
 }
 
+
 const CONTENT: Record<string, { title: string; body: React.ReactNode }> = {
   'aviso-legal': {
     title: 'Aviso Legal',
     body: (
       <div className="space-y-8">
         <section>
-          <h2 className="text-xl font-semibold mb-3">1. Datos identificativos del titular</h2>
-          <p>En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa al usuario de los siguientes datos del titular del sitio web:</p>
+          <h2 className="text-xl font-semibold mb-3">1. Datos del titular</h2>
+          <p>En cumplimiento de la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI-CE), se facilitan los siguientes datos de contacto del titular de este sitio web:</p>
           <ul className="mt-3 space-y-1 list-none">
-            <li><strong>Titular:</strong> Juan Fernández (autónomo)</li>
+            <li><strong>Titular:</strong> Juan Fernández</li>
             <li><strong>Actividad:</strong> Pintura y decoración</li>
-            <li><strong>Domicilio fiscal:</strong> Jaca, Huesca (Aragón), España</li>
+            <li><strong>Localidad:</strong> Jaca, Huesca</li>
             <li><strong>Teléfono:</strong> <a href="tel:+34699974173" className="text-premium-accent hover:underline">699 974 173</a></li>
             <li><strong>Correo electrónico:</strong> <a href="mailto:pintorjaca00@gmail.com" className="text-premium-accent hover:underline">pintorjaca00@gmail.com</a></li>
           </ul>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">2. Objeto y ámbito de aplicación</h2>
-          <p>El presente Aviso Legal regula el acceso, navegación y uso del sitio web, así como las responsabilidades derivadas de la utilización de sus contenidos. El acceso al sitio web implica la aceptación del presente Aviso Legal.</p>
+          <h2 className="text-xl font-semibold mb-3">2. Objeto</h2>
+          <p>Este sitio web tiene como finalidad presentar los servicios de pintura y decoración del titular y facilitar el contacto con posibles clientes. El acceso y uso del sitio implica la aceptación del presente aviso legal.</p>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">3. Propiedad intelectual e industrial</h2>
-          <p>Todos los contenidos del sitio web —incluyendo textos, fotografías, logotipos, gráficos y código fuente— son propiedad del titular o de terceros que han autorizado su uso, y están protegidos por la legislación española e internacional sobre propiedad intelectual e industrial. Queda prohibida su reproducción, distribución o comunicación pública sin autorización expresa.</p>
+          <h2 className="text-xl font-semibold mb-3">3. Contenidos</h2>
+          <p>Los textos, imágenes y demás contenidos del sitio son propiedad del titular o han sido incluidos con autorización. Queda prohibida su reproducción sin permiso expreso. Los presupuestos mostrados son estimaciones orientativas y no constituyen una oferta vinculante.</p>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">4. Exclusión de responsabilidades</h2>
-          <p>El titular no se responsabiliza de los daños e inconvenientes derivados del uso del sitio web, de posibles errores en los contenidos o de la falta de disponibilidad del servicio por causas ajenas a su voluntad. Los presupuestos mostrados en la web son estimaciones orientativas y no constituyen una oferta vinculante.</p>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold mb-3">5. Legislación aplicable y jurisdicción</h2>
-          <p>Este Aviso Legal se rige por la legislación española. Para la resolución de cualquier controversia derivada de su interpretación o aplicación, las partes se someten a los Juzgados y Tribunales de Jaca, con renuncia a cualquier otro fuero que pudiera corresponderles.</p>
+          <h2 className="text-xl font-semibold mb-3">4. Legislación aplicable</h2>
+          <p>Este aviso legal se rige por la legislación española vigente.</p>
         </section>
       </div>
     ),
@@ -51,48 +47,27 @@ const CONTENT: Record<string, { title: string; body: React.ReactNode }> = {
     body: (
       <div className="space-y-8">
         <section>
-          <h2 className="text-xl font-semibold mb-3">1. Responsable del tratamiento</h2>
+          <h2 className="text-xl font-semibold mb-3">1. Responsable</h2>
           <ul className="space-y-1 list-none">
-            <li><strong>Responsable:</strong> Juan Fernández</li>
+            <li><strong>Titular:</strong> Juan Fernández</li>
             <li><strong>Correo:</strong> <a href="mailto:pintorjaca00@gmail.com" className="text-premium-accent hover:underline">pintorjaca00@gmail.com</a></li>
             <li><strong>Teléfono:</strong> <a href="tel:+34699974173" className="text-premium-accent hover:underline">699 974 173</a></li>
           </ul>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">2. Datos que recogemos</h2>
-          <p>A través del formulario de solicitud de presupuesto recogemos:</p>
-          <ul className="mt-2 ml-4 space-y-1 list-disc">
-            <li>Nombre y apellidos</li>
-            <li>Dirección de correo electrónico</li>
-            <li>Número de teléfono</li>
-            <li>Información sobre el proyecto de pintura</li>
-          </ul>
+          <h2 className="text-xl font-semibold mb-3">2. Qué datos recogemos y para qué</h2>
+          <p>A través del formulario de contacto recogemos nombre, email, teléfono y descripción del proyecto, con el único fin de responder a su solicitud de presupuesto. No utilizamos esos datos para ninguna otra finalidad ni los cedemos a terceros.</p>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">3. Finalidad y base jurídica</h2>
-          <p>Los datos se tratan exclusivamente para:</p>
-          <ul className="mt-2 ml-4 space-y-1 list-disc">
-            <li><strong>Atender su solicitud de presupuesto</strong> — base legal: ejecución de un precontrato (art. 6.1.b RGPD).</li>
-            <li><strong>Comunicarnos con usted</strong> en relación con dicho presupuesto — base legal: interés legítimo del responsable (art. 6.1.f RGPD).</li>
-          </ul>
-          <p className="mt-3">No cedemos sus datos a terceros ni los utilizamos para envíos publicitarios.</p>
+          <h2 className="text-xl font-semibold mb-3">3. Conservación</h2>
+          <p>Los datos se conservan el tiempo necesario para gestionar su solicitud y, una vez resuelta, se eliminan salvo que usted solicite lo contrario.</p>
         </section>
 
         <section>
-          <h2 className="text-xl font-semibold mb-3">4. Plazo de conservación</h2>
-          <p>Los datos se conservan durante el tiempo necesario para gestionar su solicitud y, como máximo, durante 1 año desde el último contacto, salvo que usted solicite su supresión antes.</p>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold mb-3">5. Sus derechos</h2>
-          <p>En cualquier momento puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad enviando un correo a <a href="mailto:pintorjaca00@gmail.com" className="text-premium-accent hover:underline">pintorjaca00@gmail.com</a> con el asunto "Protección de datos". También tiene derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer" className="text-premium-accent hover:underline">www.aepd.es</a>).</p>
-        </section>
-
-        <section>
-          <h2 className="text-xl font-semibold mb-3">6. Seguridad</h2>
-          <p>Adoptamos las medidas técnicas y organizativas adecuadas para proteger sus datos frente a accesos no autorizados, pérdida o alteración, conforme al RGPD y la LOPDGDD.</p>
+          <h2 className="text-xl font-semibold mb-3">4. Sus derechos</h2>
+          <p>Puede ejercer sus derechos de acceso, rectificación, supresión u oposición escribiendo a <a href="mailto:pintorjaca00@gmail.com" className="text-premium-accent hover:underline">pintorjaca00@gmail.com</a> con el asunto "Protección de datos". Si considera que sus derechos no han sido atendidos, puede reclamar ante la <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer" className="text-premium-accent hover:underline">Agencia Española de Protección de Datos (aepd.es)</a>.</p>
         </section>
       </div>
     ),
